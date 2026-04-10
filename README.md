@@ -1,6 +1,18 @@
 # React JS Dashboard App
 
-Aplikasi dashboard dengan React untuk manajemen produk dengan fitur login dan CRUD lengkap.
+Mini app dashboard for testing integrasi API dengan fitur login dan CRUD.
+
+## Snapshots
+
+Screenshot Feature
+
+![login](./public/screenshots/login-page.png)
+
+![home](./public/screenshots/home-page.png)
+
+![product](./public/screenshots/product-list.png)
+
+![product-detail](./public/screenshots/product-detail.png)
 
 ## Fitur Utama
 
